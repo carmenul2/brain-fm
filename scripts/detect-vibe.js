@@ -29,7 +29,7 @@ async function fetchItunesInfo(artist, title) {
   };
 }
 
-async function detectVibeWithGemini(track, meta) {
+async function detectVibeWithGemini(track, meta, retries = 3) {
   const prompt = `
 Analizează această melodie și întoarce DOAR un obiect JSON valid (fără markdown, fără explicații extra).
 
@@ -51,22 +51,39 @@ Formatul exact al JSON-ului:
 `.trim();
 
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.7,
-        responseMimeType: "application/json"
-      }
-    })
-  });
 
-  if (!res.ok) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.7,
+          responseMimeType: "application/json"
+        }
+      })
+    });
+
+    if (res.ok) {
+      const data = await res.json();
+      const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!rawText) throw new Error("Răspuns gol de la Gemini.");
+      return JSON.parse(rawText);
+    }
+
     const errText = await res.text();
+    const isTemporary = res.status === 503 || res.status === 429;
+    if (isTemporary && attempt < retries) {
+      const waitMs = attempt * 4000;
+      console.log(`Server ocupat (${res.status}). Reîncerc în ${waitMs / 1000}s...`);
+      await new Promise((r) => setTimeout(r, waitMs));
+      continue;
+    }
+
     throw new Error(`Gemini API ${res.status}: ${errText}`);
   }
+}
 
   const data = await res.json();
   const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;

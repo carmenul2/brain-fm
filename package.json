@@ -1,0 +1,8 @@
+{
+  "name": "brain-fm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vibe": "node scripts/detect-vibe.js"
+  }
+}

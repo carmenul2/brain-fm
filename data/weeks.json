@@ -8,14 +8,38 @@
         "artist": "The Midnight",
         "title": "Sunset",
         "note": "Pe repeat de fiecare dată când ies seara.",
-        "link": ""
+        "link": "https://music.apple.com/us/album/sunset/1758759164?i=1758759167&uo=4",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/8c/46/358c46cf-6a73-7345-3541-ecdf4119efc9/859717991428_cover.jpg/600x600bb.jpg",
+        "genre": "Downtempo",
+        "year": "2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ec/25/c9ec2554-c6a1-01d1-4cfb-281cf1c98f44/mzaf_5199254239611369795.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Late Night Drive",
+          "emoji": "🌅",
+          "accentColor": "#ff5e7e",
+          "energy": 75,
+          "mood": "nostalgic și cinematic",
+          "oneLiner": "O călătorie sonoră retro-futuristă perfectă pentru luminile orașului pe timp de noapte."
+        }
       },
       {
         "rank": 2,
         "artist": "Khruangbin",
         "title": "White Gloves",
         "note": "Cel mai bun fundal pentru lucrat târziu.",
-        "link": ""
+        "link": "https://music.apple.com/us/album/white-gloves/1098176465?i=1098176720&uo=4",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/d9/24/08d924cf-3f00-268c-c772-58b7f96b5797/5060391090474_cover.jpg/600x600bb.jpg",
+        "genre": "Alternative",
+        "year": "2015",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/61/ae/7361aec8-493f-421f-a86e-32b1d61387ec/mzaf_11992163634501343526.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Late Night Groove",
+          "emoji": "🌙",
+          "accentColor": "#b8860b",
+          "energy": 45,
+          "mood": "relaxant și hipnotic",
+          "oneLiner": "Un ritm cald și plutitor, perfect pentru orele târzii de lucru."
+        }
       }
     ]
   }

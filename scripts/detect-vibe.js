@@ -85,13 +85,6 @@ Formatul exact al JSON-ului:
   }
 }
 
-  const data = await res.json();
-  const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawText) throw new Error("Răspuns gol de la Gemini.");
-
-  return JSON.parse(rawText);
-}
-
 async function main() {
   const raw = await fs.readFile(WEEKS_PATH, "utf-8");
   const weeks = JSON.parse(raw);

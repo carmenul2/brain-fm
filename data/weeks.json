@@ -1,5 +1,25 @@
 [
   {
+  "week": "2027-W01",
+  "label": "Săptămâna 29 dec – 4 ian",
+  "tracks": [
+    {
+      "rank": 1,
+      "artist": "The Motans",
+      "title": "La Nesfârșit",
+      "note": "Kinda my mood lately.",
+      "link": "https://open.spotify.com/track/3wQTqkag1OYPKzscSFrGsA?si=c97c131210a54c0c"
+    },
+    {
+      "rank": 2,
+      "artist": "Anda Adam",
+      "title": "Ajutor",
+      "note": "Cunty",
+      "link": "https://open.spotify.com/track/3e7KHHImr2SR42kaldbmOX?si=4e6975d4f4064bba"
+    }
+  ]
+},
+  {
     "week": "2026-W52",
     "label": "Săptămâna 22 – 28 dec",
     "tracks": [

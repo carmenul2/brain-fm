@@ -1,24 +1,48 @@
 [
   {
-  "week": "2027-W01",
-  "label": "Săptămâna 29 dec – 4 ian",
-  "tracks": [
-    {
-      "rank": 1,
-      "artist": "The Motans",
-      "title": "La Nesfârșit",
-      "note": "Kinda my mood lately.",
-      "link": "https://open.spotify.com/track/3wQTqkag1OYPKzscSFrGsA?si=c97c131210a54c0c"
-    },
-    {
-      "rank": 2,
-      "artist": "Anda Adam",
-      "title": "Ajutor",
-      "note": "Cunty",
-      "link": "https://open.spotify.com/track/3e7KHHImr2SR42kaldbmOX?si=4e6975d4f4064bba"
-    }
-  ]
-},
+    "week": "2027-W01",
+    "label": "Săptămâna 29 dec – 4 ian",
+    "tracks": [
+      {
+        "rank": 1,
+        "artist": "The Motans",
+        "title": "La Nesfârșit",
+        "note": "Kinda my mood lately.",
+        "link": "https://open.spotify.com/track/3wQTqkag1OYPKzscSFrGsA?si=c97c131210a54c0c",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fa/e7/f2/fae7f2f0-9b00-1a5b-cd0e-91361c6b376b/cover.jpg/600x600bb.jpg",
+        "genre": "Pop",
+        "year": "2021",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/67/94/d7/6794d78c-f8af-cca3-005b-3e61c9d01965/mzaf_17563734145061535726.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Melancholic Pop",
+          "emoji": "🌌",
+          "accentColor": "#4a69bd",
+          "energy": 65,
+          "mood": "contemplativ și melancolic",
+          "oneLiner": "O călătorie sonoră nocturnă prin gânduri nespuse și dorințe persistente."
+        }
+      },
+      {
+        "rank": 2,
+        "artist": "Anda Adam",
+        "title": "Ajutor",
+        "note": "Cunty",
+        "link": "https://open.spotify.com/track/3e7KHHImr2SR42kaldbmOX?si=4e6975d4f4064bba",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1f/7d/0f/1f7d0f8e-3ec4-6720-888d-1fb60e9b07a2/artwork.jpg/600x600bb.jpg",
+        "genre": "Contemporary R&B",
+        "year": "2005",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/88/5d/3a885d1c-b3ee-55d8-3c14-ea58915e39f6/mzaf_12419411803569366350.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Y2K Club Banger",
+          "emoji": "🔥",
+          "accentColor": "#ff2a85",
+          "energy": 90,
+          "mood": "intens și provocator",
+          "oneLiner": "Un manifest R&B românesc plin de atitudine și energie efervescentă."
+        }
+      }
+    ]
+  },
   {
     "week": "2026-W52",
     "label": "Săptămâna 22 – 28 dec",

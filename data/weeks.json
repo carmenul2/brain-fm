@@ -184,16 +184,12 @@
         "rank": 10,
         "artist": "AdelinMM",
         "title": "ISABEL MARANT",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/1e/f3/b01ef3c5-a7fa-13fb-d5e2-e80648e39bfa/cover.jpg/600x600bb.jpg",
+        "genre": "Hip-Hop/Rap",
+        "year": "2026",
         "note": "moment de slăbiciune",
-        "link": "https://open.spotify.com/track/3LVhWsxMk8WTCf4yaASm2G?si=1a5307444b894d2f",
-        "vibeData": {
-          "vibe": "Traj Trap Urban",
-          "emoji": "🔥",
-          "accentColor": "#ff3366",
-          "energy": 80,
-          "mood": "intens și captivant",
-          "oneLiner": "Un beat modern și direct care te transpune instant în energia străzii."
-        }
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/6c/d9/cb6cd941-2d30-5941-6ddf-bf9821a46017/mzaf_11032427814724288231.plus.aac.p.m4a",
+        "link": "https://music.apple.com/ro/album/isabel-marant/6811928903?i=6811928908&uo=4"
       }
     ]
   }

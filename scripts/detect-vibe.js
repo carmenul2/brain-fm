@@ -11,22 +11,36 @@ if (!GEMINI_API_KEY) {
 }
 
 async function fetchItunesInfo(artist, title) {
-  const query = encodeURIComponent(`${artist} ${title}`);
-  const url = `https://itunes.apple.com/search?term=${query}&entity=song&limit=1`;
-  const res = await fetch(url);
-  if (!res.ok) return null;
+  const mainArtist = artist.split(/,|&|feat\.?|ft\.?/i)[0].trim();
+  const cleanTitle = title.replace(/['’"]/g, "").trim();
 
-  const data = await res.json();
-  const track = data.results?.[0];
-  if (!track) return null;
+  const queries = [
+    `${artist} ${title}`,
+    `${mainArtist} ${cleanTitle}`,
+    `${title}`
+  ];
 
-  return {
-    cover: track.artworkUrl100?.replace("100x100bb", "600x600bb") || "",
-    genre: track.primaryGenreName || "",
-    year: track.releaseDate ? track.releaseDate.slice(0, 4) : "",
-    previewUrl: track.previewUrl || "",
-    itunesUrl: track.trackViewUrl || ""
-  };
+  for (const q of queries) {
+    for (const country of ["RO", "US"]) {
+      const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&country=${country}&entity=song&limit=1`;
+      const res = await fetch(url);
+      if (!res.ok) continue;
+
+      const data = await res.json();
+      const track = data.results?.[0];
+      if (track) {
+        return {
+          cover: track.artworkUrl100?.replace("100x100bb", "600x600bb") || "",
+          genre: track.primaryGenreName || "",
+          year: track.releaseDate ? track.releaseDate.slice(0, 4) : "",
+          previewUrl: track.previewUrl || "",
+          itunesUrl: track.trackViewUrl || ""
+        };
+      }
+    }
+  }
+
+  return null;
 }
 
 async function detectVibeWithGemini(track, meta, retries = 3) {

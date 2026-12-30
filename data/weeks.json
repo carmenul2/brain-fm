@@ -185,7 +185,15 @@
         "artist": "AdelinMM",
         "title": "ISABEL MARANT",
         "note": "moment de slăbiciune",
-        "link": "https://open.spotify.com/track/3LVhWsxMk8WTCf4yaASm2G?si=1a5307444b894d2f"
+        "link": "https://open.spotify.com/track/3LVhWsxMk8WTCf4yaASm2G?si=1a5307444b894d2f",
+        "vibeData": {
+          "vibe": "Traj Trap Urban",
+          "emoji": "🔥",
+          "accentColor": "#ff3366",
+          "energy": 80,
+          "mood": "intens și captivant",
+          "oneLiner": "Un beat modern și direct care te transpune instant în energia străzii."
+        }
       }
     ]
   }

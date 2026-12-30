@@ -149,13 +149,17 @@
         "note": "fostu' sau fost tu? that is the question",
         "link": "https://open.spotify.com/track/1Jgcn3kjdUVh4sTVdtIL3X?si=8fa1cfb56bf74297",
         "vibeData": {
-          "vibe": "Melancholic Urban Pop",
+          "vibe": "Pop Urban Melancolic",
           "emoji": "💔",
           "accentColor": "#ff4757",
-          "energy": 65,
-          "mood": "nostalgic și ironic",
-          "oneLiner": "O privire plină de umor amar peste umăr la o iubire trecută."
-        }
+          "energy": 68,
+          "mood": "ironic și nostalgic",
+          "oneLiner": "O reinterpretare jucăușă și sinceră a unei despărțiri inevitabile."
+        },
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/21/e3/0b21e3e7-2f86-55cf-2b62-5d3d5e05dbba/25UM1IM25725.rgb.jpg/600x600bb.jpg",
+        "genre": "Pop",
+        "year": "2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/a1/7e/4aa17e9a-bdb2-fc75-7bbc-6a95987dc0b7/mzaf_4133736634728110701.plus.aac.p.m4a"
       },
       {
         "rank": 9,
@@ -183,13 +187,17 @@
         "note": "moment de slăbiciune",
         "link": "https://open.spotify.com/track/3LVhWsxMk8WTCf4yaASm2G?si=1a5307444b894d2f",
         "vibeData": {
-          "vibe": "Trap Melancholic",
-          "emoji": "🥀",
-          "accentColor": "#ff4757",
-          "energy": 65,
+          "vibe": "Urban Flex Trap",
+          "emoji": "🔥",
+          "accentColor": "#ff3366",
+          "energy": 82,
           "mood": "vulnerabil și intens",
-          "oneLiner": "O confesiune nocturnă purtată pe beat-uri trap și regrete ascunse."
-        }
+          "oneLiner": "O confesiune sinceră mascată în lux și ritmuri trap."
+        },
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/72/2e/5e722e5a-80e2-26f3-c9b4-a0c6819360bd/23UMGIM99779.rgb.jpg/600x600bb.jpg",
+        "genre": "Hip-Hop/Rap",
+        "year": "2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/b4/78/01b478b0-92ee-17b5-0caf-767be48b0059/mzaf_14779871235351096606.plus.aac.p.m4a"
       }
     ]
   }

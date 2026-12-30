@@ -46,56 +46,150 @@
         "artist": "Feli",
         "title": "Rațele si vânătorii",
         "note": "Instrumentalul 🤌",
-        "link": "https://open.spotify.com/track/5oaJk4vgxl6xByZ3a9LUWc?si=99aedfdf2230497f"
+        "link": "https://open.spotify.com/track/5oaJk4vgxl6xByZ3a9LUWc?si=99aedfdf2230497f",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/c4/76/07c476fa-b7da-0414-faff-3310a70d2f68/6420565007063.jpg/600x600bb.jpg",
+        "genre": "Pop",
+        "year": "2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/c0/5b/81c05b3a-b5bd-da2d-4737-b8ba07de1b6a/mzaf_8365545199991505131.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Jucăuș și Ritmuri Vii",
+          "emoji": "🎯",
+          "accentColor": "#ff5c8a",
+          "energy": 82,
+          "mood": "dinamic și efervescent",
+          "oneLiner": "Un joc muzical plin de energie cu un instrumental absolut delicios."
+        }
       },
       {
         "rank": 4,
         "artist": "Brighi",
         "title": "Ce te faci?",
         "note": "Cunty x2",
-        "link": "https://open.spotify.com/track/0uREKAZVi10bj11JKiaZqK?si=7f55198ccea2405c"
+        "link": "https://open.spotify.com/track/0uREKAZVi10bj11JKiaZqK?si=7f55198ccea2405c",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0a/8c/73/0a8c7349-6599-41b7-dd3a-d2bf24394fea/6420565425058.jpg/600x600bb.jpg",
+        "genre": "Pop",
+        "year": "2012",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/37/74/ae/3774aeae-57f3-829b-9b04-ec1e48b28372/mzaf_13092496900509052014.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Club Pop Nostalgia",
+          "emoji": "🔥",
+          "accentColor": "#ff2a85",
+          "energy": 88,
+          "mood": "vibrant și încrezător",
+          "oneLiner": "Un hit radiofonic românesc din 2012 cu o atitudine extrem de puternică."
+        }
       },
       {
         "rank": 5,
         "artist": "Enrique Iglesias, Bad Bunny",
         "title": "EL BAÑO",
         "note": "my weakness, my beloved, Enrique",
-        "link": "https://open.spotify.com/track/2vvdTrdryjsl8DmPIMDWZU?si=f8f8ed49c8914ab3"
+        "link": "https://open.spotify.com/track/2vvdTrdryjsl8DmPIMDWZU?si=f8f8ed49c8914ab3",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/58/41/d8584106-801b-3dd1-a396-c35888619191/886446929262.jpg/600x600bb.jpg",
+        "genre": "Urbano latino",
+        "year": "2018",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/f7/73/3df773d5-cd40-5953-8662-5d5e7d1c518e/mzaf_3076556046558396142.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Sensual Late Night",
+          "emoji": "🔥",
+          "accentColor": "#ff3366",
+          "energy": 80,
+          "mood": "seductor și captivant",
+          "oneLiner": "O capodoperă urbană plină de pasiune și ritmuri molipsitoare care te cuceresc instant.",
+          "myWeakness": "my beloved, Enrique"
+        }
       },
       {
         "rank": 6,
         "artist": "Irina Rimes",
         "title": "Picătura chinezească",
         "note": "Cam aproape de suflet",
-        "link": "https://open.spotify.com/track/0fGFLZiZq254TEntlRzHLf?si=febf630783274f84"
+        "link": "https://open.spotify.com/track/0fGFLZiZq254TEntlRzHLf?si=febf630783274f84",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/fa/b8/fcfab8f7-3dcb-a726-f094-b3da726c2309/cover.jpg/600x600bb.jpg",
+        "genre": "Pop",
+        "year": "2026",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/fe/9f/82fe9f39-2854-197d-8c8d-f5ed85967162/mzaf_6456012253483795456.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Melancholic Pop",
+          "emoji": "💧",
+          "accentColor": "#3b82f6",
+          "energy": 65,
+          "mood": "intimist și vulnerabil",
+          "oneLiner": "O picătură de dor care sapă ncet în suflet.",
+          "artist": "Irina Rimes",
+          "titlu": "Picătura chinezească",
+          "gen": "Pop",
+          "an": 2026,
+          "notaMea": "Cam aproape de suflet"
+        }
       },
       {
         "rank": 7,
         "artist": "Zara Larsson",
         "title": "Ruin My Life",
         "note": "Some nights be like this",
-        "link": "https://open.spotify.com/track/4nyY8oVjbX2d4qzlpiVM5n?si=052c80e2061448fc"
+        "link": "https://open.spotify.com/track/4nyY8oVjbX2d4qzlpiVM5n?si=052c80e2061448fc",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/7f/aa/3c7faa0f-dde7-f89f-e355-981bfb3f7673/886447369692.jpg/600x600bb.jpg",
+        "genre": "Pop",
+        "year": "2018",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/90/00/bc9000f3-3287-a7a4-ef2c-657950a557a6/mzaf_832193410666163344.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Energetic Pop Anthem",
+          "emoji": "💔",
+          "accentColor": "#ff2a6d",
+          "energy": 82,
+          "mood": "intens și captivant",
+          "oneLiner": "O capodogramă pop despre atracția toxică care te face să vrei haos."
+        }
       },
       {
         "rank": 8,
         "artist": "Feli, Grasu XXL",
         "title": "Fostu'",
         "note": "fostu' sau fost tu? that is the question",
-        "link": "https://open.spotify.com/track/1Jgcn3kjdUVh4sTVdtIL3X?si=8fa1cfb56bf74297"
+        "link": "https://open.spotify.com/track/1Jgcn3kjdUVh4sTVdtIL3X?si=8fa1cfb56bf74297",
+        "vibeData": {
+          "vibe": "Melancholic Pop",
+          "emoji": "💔",
+          "accentColor": "#ff4757",
+          "energy": 65,
+          "mood": "nostalgic și ironic",
+          "oneLiner": "O privire plină de haz și amărăciune spre fantomele relațiilor trecute."
+        }
       },
       {
         "rank": 9,
         "artist": "rares, Lazy Ed, Costel Biju",
         "title": "Taj Mahal",
         "note": "well...",
-        "link": "https://open.spotify.com/track/5JVGD7bFXKxWbSt1KItPz0?si=73b2e64c24e64d07"
+        "link": "https://open.spotify.com/track/5JVGD7bFXKxWbSt1KItPz0?si=73b2e64c24e64d07",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/1e/78/0d1e78a7-ad6a-656f-40d5-c15526a4ed32/cover.jpg/600x600bb.jpg",
+        "genre": "Europe",
+        "year": "2026",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/e3/75/dde37561-6e78-17f3-7398-7c7075c99ca5/mzaf_4369912442734453081.plus.aac.p.m4a",
+        "vibeData": {
+          "vibe": "Manele Clubbing Vibe",
+          "emoji": "🕌",
+          "accentColor": "#ffaa00",
+          "energy": 88,
+          "mood": "petrecere și efervescență urbană",
+          "oneLiner": "O fuziune surprinzătoare de pop-trap și manele moderne, numai bună pentru cluburi."
+        }
       },
       {
         "rank": 10,
         "artist": "AdelinMM",
         "title": "ISABEL MARANT",
         "note": "moment de slăbiciune",
-        "link": "https://open.spotify.com/track/3LVhWsxMk8WTCf4yaASm2G?si=1a5307444b894d2f"
+        "link": "https://open.spotify.com/track/3LVhWsxMk8WTCf4yaASm2G?si=1a5307444b894d2f",
+        "vibeData": {
+          "vibe": "Traj Trap Urban",
+          "emoji": "👟",
+          "accentColor": "#e63946",
+          "energy": 80,
+          "mood": "vulnerabil și intens",
+          "oneLiner": "O confesiune nocturnă pe beat-uri trap despre regrete și dorințe ascunse."
+        }
       }
     ]
   }

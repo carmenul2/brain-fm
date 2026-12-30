@@ -189,7 +189,15 @@
         "year": "2026",
         "note": "moment de slăbiciune",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/6c/d9/cb6cd941-2d30-5941-6ddf-bf9821a46017/mzaf_11032427814724288231.plus.aac.p.m4a",
-        "link": "https://music.apple.com/ro/album/isabel-marant/6811928903?i=6811928908&uo=4"
+        "link": "https://music.apple.com/ro/album/isabel-marant/6811928903?i=6811928908&uo=4",
+        "vibeData": {
+          "vibe": "Urban Trap Melancholy",
+          "emoji": "🥀",
+          "accentColor": "#e63946",
+          "energy": 65,
+          "mood": "vulnerabil și confuz",
+          "oneLiner": "O confesiune nocturnă prinsă între regrete și atracție toxică."
+        }
       }
     ]
   }

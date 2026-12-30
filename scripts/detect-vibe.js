@@ -11,30 +11,44 @@ if (!GEMINI_API_KEY) {
 }
 
 async function fetchItunesInfo(artist, title) {
+  const normalize = (s = "") =>
+    s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+
   const mainArtist = artist.split(/,|&|feat\.?|ft\.?/i)[0].trim();
   const cleanTitle = title.replace(/['’"]/g, "").trim();
+  const targetArtist = normalize(mainArtist);
+  const targetTitle = normalize(cleanTitle);
 
   const queries = [
     `${artist} ${title}`,
     `${mainArtist} ${cleanTitle}`,
-    `${title}`
+    `${mainArtist}`
   ];
 
   for (const q of queries) {
     for (const country of ["RO", "US"]) {
-      const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&country=${country}&entity=song&limit=1`;
+      const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&country=${country}&entity=song&limit=10`;
       const res = await fetch(url);
       if (!res.ok) continue;
 
       const data = await res.json();
-      const track = data.results?.[0];
-      if (track) {
+      const results = data.results || [];
+      const match = results.find((r) => {
+        const rArtist = normalize(r.artistName);
+        const rTitle = normalize(r.trackName);
+        return (
+          (rArtist.includes(targetArtist) || targetArtist.includes(rArtist)) &&
+          (rTitle.includes(targetTitle) || targetTitle.includes(rTitle))
+        );
+      });
+
+      if (match) {
         return {
-          cover: track.artworkUrl100?.replace("100x100bb", "600x600bb") || "",
-          genre: track.primaryGenreName || "",
-          year: track.releaseDate ? track.releaseDate.slice(0, 4) : "",
-          previewUrl: track.previewUrl || "",
-          itunesUrl: track.trackViewUrl || ""
+          cover: match.artworkUrl100?.replace("100x100bb", "600x600bb") || "",
+          genre: match.primaryGenreName || "",
+          year: match.releaseDate ? match.releaseDate.slice(0, 4) : "",
+          previewUrl: match.previewUrl || "",
+          itunesUrl: match.trackViewUrl || ""
         };
       }
     }

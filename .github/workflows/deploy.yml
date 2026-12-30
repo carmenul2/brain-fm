@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -57,6 +58,9 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
+
+      - name: Wait for artifact listing
+        run: sleep 10
 
       - name: Deploy to GitHub Pages
         id: deployment
